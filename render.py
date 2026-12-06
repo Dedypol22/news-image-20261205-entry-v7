@@ -630,7 +630,7 @@ BRIEFS = [
     (20, "UK · EPL", "Chelsea beat Liverpool 3-0: Caicedo 17', Emegha 82', Estevao 87'; Barcola sent off 60'", "Reuters·Opta"),
     (21, "UAE · F1", "Hadjar takes Abu Dhabi pole 1:23.956; Russell front row, Verstappen 3rd", "Crash.net·F1"),
     (22, "INDIA · SEC", "Modi & Shah lead 61st DGP-IGP police summit at Tirupati", "PIB"),
-    (23, "US · CFB", "Georgia beat Texas 34-17 for SEC title; Indiana–UCLA late B1G final", "USA Today·NCAA"),
+    (23, "US · CFB", "Indiana 31-21 UCLA: repeat Big Ten champions, CFP berth; Georgia 34-17 Texas", "USA Today·NCAA"),
     (24, "CHESS", "Geneva rest day: Sindarov leads Gukesh 5.5–3.5; Game 10 Sunday", "FIDE·Chess.com"),
     (25, "SPACE", "Falcon 9 launches NROL-132; NRO confirms satellites deployed", "Spaceflight Now"),
     (26, "THAILAND", "National Day & Father's Day honours late King Bhumibol", "Official"),
